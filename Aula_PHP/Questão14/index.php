@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <?php
+
+   function contarChamadas() {
+    
+    static $contador = 0;
+    $contador++;
+    print "a função foi chamda $contador vezes";
+    print "<br>";
+   }
+
+   contarChamadas();
+   contarChamadas();
+   contarChamadas();
+
+
+    ?>
+</body>
+</html>
